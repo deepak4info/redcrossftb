@@ -1,0 +1,10 @@
+<div class="mt-4 mb-2 container">
+
+<div *ngIf="service" class="service-details">
+    <h2 class="mt-4">{{ service.name }}</h2>
+    <img [src]="service.img" [alt]="service.name">
+    <p>{{ service.description }}</p>
+    <!-- <a routerLink="/">← Back to Services</a> -->
+  </div>
+  </div>
+  

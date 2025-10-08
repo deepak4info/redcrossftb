@@ -1,0 +1,12 @@
+<div class="mt-4 mb-2 container">
+  <div *ngIf="activity" class="activity-details">
+    <h2 class="mt-4">{{ activity.title }}</h2>
+
+    <div class="activity-images">
+      <img *ngFor="let img of activity.images" [src]="img" [alt]="activity.title" />
+    </div>
+
+    <p>{{ activity.description }}</p>
+    <!-- <p class="text-left"><strong>Date:</strong> {{ activity.date }}</p> -->
+  </div>
+</div>
